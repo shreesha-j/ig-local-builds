@@ -1,0 +1,93 @@
+{
+  "url": "https://www.instagram.com/reel/DhELXmcBvvD/",
+  "shortcode": "DhELXmcBvvD",
+  "kind": "reel",
+  "author": "ryanprompts",
+  "author_name": "Ryan Simpson | AI Marketing",
+  "caption": "From storyboard to final: the paper explainer.\n\nOn the left is the hand-drawn storyboard for each beat. On the right is the finished paper collage Reel, playing right alongside it.\n\nComment PAPER and I'll send you the skill to create videos like this.\n\n#storyboard #papercollage #motiongraphics #claudeai",
+  "hashtags": [
+    "claudeai",
+    "motiongraphics",
+    "papercollage",
+    "storyboard"
+  ],
+  "upload_date": "2026-12-17",
+  "duration": null,
+  "likes": 2125,
+  "comments_count": 3854,
+  "views": null,
+  "media": [
+    "posts/instagram_DhELXmcBvvD/media/DhELXmcBvvD_00001.mp4"
+  ],
+  "transcript": "This looks like paper, but it moves in code. The pictures are AI. Each one gets cut out like a sticker, so every piece moves on its own. Then it's one long camera move. Street to sky, no cuts. They said AI can't edit. So here's the file. Animated with Claude, in code.",
+  "transcript_words": 53,
+  "language": "en",
+  "frames": [
+    {
+      "t": 0.7,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f00_000.7s.jpg"
+    },
+    {
+      "t": 2.2,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f01_002.2s.jpg"
+    },
+    {
+      "t": 3.7,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f02_003.7s.jpg"
+    },
+    {
+      "t": 5.2,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f03_005.2s.jpg"
+    },
+    {
+      "t": 6.7,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f04_006.7s.jpg"
+    },
+    {
+      "t": 8.1,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f05_008.1s.jpg"
+    },
+    {
+      "t": 9.6,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f06_009.6s.jpg"
+    },
+    {
+      "t": 11.1,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f07_011.1s.jpg"
+    },
+    {
+      "t": 12.6,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f08_012.6s.jpg"
+    },
+    {
+      "t": 14.1,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f09_014.1s.jpg"
+    },
+    {
+      "t": 15.6,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f10_015.6s.jpg"
+    },
+    {
+      "t": 17.0,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f11_017.0s.jpg"
+    },
+    {
+      "t": 18.5,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f12_018.5s.jpg"
+    },
+    {
+      "t": 20.0,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f13_020.0s.jpg"
+    },
+    {
+      "t": 21.5,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f14_021.5s.jpg"
+    },
+    {
+      "t": 23.0,
+      "path": "posts/instagram_DhELXmcBvvD/frames/f15_023.0s.jpg"
+    }
+  ],
+  "contact_sheet": "posts/instagram_DhELXmcBvvD/frames/contact.jpg",
+  "errors": []
+}

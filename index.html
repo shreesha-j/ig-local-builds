@@ -1,0 +1,321 @@
+<!doctype html><meta charset=utf-8><title>IG ditto: understanding</title><style>
+body{margin:0;padding:24px;background:#111;color:#ddd;font:14px/1.5 system-ui}section{border-top:1px solid #333;padding:18px 0}
+h2{margin:0 0 10px}.v{display:flex;gap:8px;overflow-x:auto}video{height:420px;border-radius:6px;background:#000}
+img{max-width:100%;margin:10px 0;border-radius:6px}pre{white-space:pre-wrap;background:#1a1a1a;padding:12px;border-radius:6px}summary{cursor:pointer;margin:6px 0}</style>
+<h1>Four posts, as fetched and understood locally</h1><section><h2>DhELXmcBvvD</h2><div class="v"><video src="posts/instagram_DhELXmcBvvD/media/DhELXmcBvvD_00001.mp4" controls muted loop playsinline></video></div><img src="posts/instagram_DhELXmcBvvD/frames/contact.jpg"><details><summary>Caption</summary><pre># Instagram reel DhELXmcBvvD
+
+- **URL:** https://www.instagram.com/reel/DhELXmcBvvD/
+- **Author:** ryanprompts (Ryan Simpson | AI Marketing)
+- **Date:** 2026-12-17
+- **Stats:** likes 2125, comments 3854
+- **Hashtags:** #claudeai #motiongraphics #papercollage #storyboard
+
+## Caption
+
+From storyboard to final: the paper explainer.
+
+On the left is the hand-drawn storyboard for each beat. On the right is the finished paper collage Reel, playing right alongside it.
+
+Comment PAPER and I&#x27;ll send you the skill to create videos like this.
+
+#storyboard #papercollage #motiongraphics #claudeai
+
+## Transcript (53 words, en)
+
+This looks like paper, but it moves in code. The pictures are AI. Each one gets cut out like a sticker, so every piece moves on its own. Then it&#x27;s one long camera move. Street to sky, no cuts. They said AI can&#x27;t edit. So here&#x27;s the file. Animated with Claude, in code.
+
+## Media
+
+</pre></details><details open><summary>Local model understanding</summary><pre># What it is  
+A split-screen Instagram Reel comparison showing hand-drawn storyboards versus final paper collage animations for a &quot;paper explainer&quot; video. Ryan Simpson (ryanprompts) created it to demonstrate how AI-generated visuals are cut into sticker-like elements and animated with code, claiming the technique defies traditional editing limits. The creator offers a skill-sharing CTA via comments (&quot;Comment PAPER&quot;).  
+
+# The thing to rebuild  
+A static split-screen UI comparison artifact:  
+- Instagram Reel screenshot interface showing left (hand-drawn storyboard) vs right (paper collage video frame)  
+- Fixed timecode bars with &quot;BEAT X/07&quot; labels and timestamps (e.g., `00:02.16 / 00:23.62`)  
+- Static text overlays including &quot;From storyboard to final&quot;, &quot;STORYBOARD/FINAL&quot; labels, and CTA (&quot;Comment PAPER...&quot;)  
+
+# Timeline  
+000.7s → Instagram UI showing notebook-style storyboard vs video frame with clock tower  
+002.2s → Storyboard sketch labeled &quot;PAPER EXPLAINER 02 / YEAR WIPES&quot; vs green screen final  
+003.7s → Notebook page &quot;03 / STICKER CUTOUT&quot; vs blank beige rectangle (no motion)  
+005.2s → Hand-drawn storyboard with film projector notes vs green screen video frame  
+006.7s → Storyboard sketch (&quot;04 / CODE RIG&quot;) vs vintage film equipment collage  
+008.1s → Notebook page &quot;05 / SKYSCRAPER&quot; vs blue sky paper collage  
+009.6s → Storyboard with parallax notes vs solid blue rectangle (final frame)  
+011.1s → Storyboard sketch (&quot;05 / SKYSCRAPER&quot;) vs skyscraper collage with speech bubble  
+012.6s → Notebook page &quot;05 / SKYSCRAPER&quot; vs blue sky paper collage  
+014.1s → Storyboard notes (&quot;Fly up to t...&quot;) vs blue sky video frame  
+015.6s → Typewriter storyboard (&quot;AI CAN&#x27;T ED&quot;) vs vintage typewriter collage  
+017.0s → Notebook page &quot;07 / LAPTOP -- TV&quot; vs laptop/TV paper collage  
+018.5s → Storyboard with &quot;Claude+ Finished 100%&quot; vs grayscale video frame  
+020.0s → Notebook page &quot;07 / LAPTOP → TV&quot; vs wooden TV collage  
+021.5s → Storyboard notes (&quot;animated with CLAUDE&quot;) vs laptop/TV paper collage  
+023.0s → Final split-screen showing laptop inside TV vs sticker CTA  
+
+# Visual spec  
+- **Layout**: Vertical split-screen (left = storyboard, right = final video frame) on black background; fixed timecode bar at bottom  
+- **Colors**:  
+  - Storyboard: Off-white/cream paper with black ink, orange text highlights (&quot;final&quot;, &quot;PAPER&quot;)  
+  - Final frames: Blue sky (#0078D7), beige buildings, green trees, vintage brown TV  
+  - UI elements: White/sans-serif text; orange accents for key terms; red dot on &quot;FINAL&quot; label  
+- **Typography**: Bold sans-serif headers (&quot;From storyboard to final&quot;), smaller handwritten-style notes on storyboards  
+- **Objects**: Spiral notebook pages with hand-drawn sketches (clock towers, film projectors), torn paper collage elements (clouds, skyscrapers), vintage TV/typewriter illustrations  
+
+# Motion and interactions  
+- **Frame-by-frame progression**: Reel plays sequentially as implied by timecodes (`00:02.16` → `00:03.63` etc.), but frames are static screenshots showing *only* the comparison UI (no actual video playback visible)  
+- **No user interaction**: Zero cursor/hover states shown; all elements are static per frame notes (&quot;static frame,&quot; &quot;no motion/interaction&quot;)  
+- **Timecode bar behavior**: Orange progress bar shows `01–07` beats advancing linearly (e.g., `00:02.16 / 00:23.62` → `00:03.63 / 00:23.62`)  
+
+# Likely tech  
+- **CSS/HTML**: Static layout for split-screen UI with fixed timecode bars (no animation needed)  
+- **SVG/PNG assets**: Hand-drawn storyboard sketches and paper collage frames as static images (e.g., `contact.jpg`, frame-specific JPGs)  
+- **No complex libraries**: No WebGL/GSAP required—this is purely a flat design comparison. Reason: All motion is implied via timecodes, not actual animation in the UI  
+
+# Ditto build plan  
+1. Create HTML/CSS structure with black background and vertical split-screen layout (`&lt;div class=&quot;split&quot;&gt;` with `left`/`right` columns)  
+2. Add fixed timecode bar at bottom using CSS pseudo-elements (e.g., `::after` for orange progress bar showing `07/07`)  
+3. Insert static images:  
+   - `contact.jpg` as header background  
+   - Frame-specific JPGs (`f00_000.7s.jpg`, etc.) as `&lt;img&gt;` elements in respective columns (no scaling)  
+4. Generate procedural elements:  
+   - Timecode text using CSS counters for `BEAT X/07` labels (e.g., `counter-increment: beat;`)  
+   - Orange &quot;final&quot; label via pseudo-element on right column (`right-column::before { content: &#x27;FINAL&#x27;; color: orange }`)  
+5. Add static text overlays with white/sans-serif font for headers (&quot;From storyboard to final&quot;) and CTA (&quot;Comment PAPER...&quot;)  
+
+# Unknowns  
+- **Video playback mechanics**: How the Reel actually plays (e.g., frame transitions) isn&#x27;t shown—only static screenshots of its UI  
+- **&quot;PAPER&quot; button behavior**: The CTA&#x27;s implementation is implied but not visible (e.g., whether it triggers a download or link)  
+- **Animation workflow**: Exact steps for &quot;cutting out stickers in code&quot; aren&#x27;t depicted—only the final result  
+- **Reel timeline**: Actual video duration vs. frame timestamps (`00:23.62` is likely total length, not beat timing)
+</pre></details></section><section><h2>Deb92wnISDm</h2><div class="v"><video src="posts/instagram_Deb92wnISDm/media/Deb92wnISDm_00001.mp4" controls muted loop playsinline></video></div><img src="posts/instagram_Deb92wnISDm/frames/contact.jpg"><details><summary>Caption</summary><pre># Instagram reel Deb92wnISDm
+
+- **URL:** https://www.instagram.com/reel/Deb92wnISDm/
+- **Author:** sam.john.creates (Sam John)
+- **Date:** 2026-10-13
+- **Stats:** likes 11445, comments 983
+- **Hashtags:** #cinematic #creative #editing #videography
+
+## Caption
+
+That intro and all the text animations were edited by Claude in the Invideo Editor, so comment “Invideo” and I’ll send you the link for the connector to @invideo.io 
+
+#creative #editing #videography #cinematic
+
+## Transcript (183 words, en)
+
+Okay, so today I&#x27;m going to be showing you how I make animations in graphics like using Claude in the in-video editor in a matter of minutes. Just describe the animation, drop in the references, and it builds up. But here&#x27;s the problem with workflows like this. If something&#x27;s not right, then you need to constantly reprompt. So with the in-video connector, Claude is building directly on your tim</pre></details><details open><summary>Local model understanding</summary><pre># What it is  
+This Instagram reel showcases a tutorial for creating motion graphics using Claude AI within Invideo Editor. Sam John (author) demonstrates how to connect Claude directly to the editor for real-time animation adjustments, claiming all visible text animations and sound design were generated by Claude. The creator offers a connector link via comments for users who comment &quot;Invideo&quot; or &quot;Invideo&quot;.  
+
+# The thing to rebuild  
+- Invideo Editor UI screenshots (f00_001.5s, f06_020.0s, f09_029.2s) showing text animation workflows and connector settings  
+- Claude AI interface mockups (f06_020.0s, f08_026.2s) with prompt input fields and sound effect options  
+- Static promotional frames (f01_004.6s, f05_016.9s) displaying animated text overlays on video previews  
+- Consistent branding elements: top-left &quot;SAM.JOHN.CREATES&quot; logo + top-right &quot;INVIDEO EDITOR&quot; label  
+
+# Timeline  
+001.5s → Invideo Editor UI showing &quot;SHOWING YOU&quot; text animation with cursor hover state  
+004.6s → Black-framed TV screen displaying &quot;THISSSSS&quot; text over a window scene  
+007.7s → Sam John speaking to camera in warm-lit room (static frame)  
+013.9s → Laptop showing editing interface with &quot;then you need to&quot; text overlay  
+020.0s → Split-screen view: person talking left + Invideo Editor timeline panels right  
+026.2s → Claude AI prompt input screen (&quot;Sounds good. Drop in any sou...&quot;)  
+032.3s → Invideo Editor&#x27;s &quot;Connectors&quot; menu with cursor hovering over &quot;Connectors&quot;  
+047.7s → Centered &quot;Invideo&quot; text animation with purple gradient effect  
+
+# Visual spec  
+- **Layout**: Fixed 16:9 aspect ratio; top-left logo (&quot;SAM.JOHN.CREATES&quot;), top-right label (&quot;INVIDEO EDITOR&quot;); bottom ad line (&quot;AD | How to create...&quot;)  
+- **Colors**:  
+  - Backgrounds: Light beige (#F5F0E9), warm orange (#FFA500), dark brown (#3D2B1C)  
+  - Text accents: Orange (#FF6B35) for &quot;YOU&quot;, gradient pink-orange for &quot;U&quot; (f00_001.5s); green orb #00FF9D; yellow lamp #FFFF00  
+- **Typography**: Bold sans-serif for headers (&quot;SHOWING YOU&quot;), clean sans-serif for body text; &quot;Invideo&quot; uses purple gradient (#8A2BE2) with brushstroke border (f07_023.1s)  
+- **Objects**: Glowing green orb on mantel, honeycomb lamp, red patterned box, fireplace candles  
+
+# Motion and interactions  
+- Cursor hover states: Over &quot;U&quot; in &quot;SHOWING YOU&quot; text (f00_001.5s), over &quot;Connectors&quot; menu item (f03_029.2s)  
+- Text animations: &quot;THISSSSS&quot; stretching effect (f01_004.6s); &quot;Invideo&quot; text with purple gradient glitch (f07_023.1s)  
+- UI transitions: Smooth fade between Invideo Editor screens (f05_016.9s → f06_020.0s)  
+- No scroll/click behavior visible in static frames; all motion is implied via text descriptions  
+
+# Likely tech  
+- **CSS/JS**: Primary implementation for UI elements and text animations (no video playback needed)  
+- **Reasoning**: All artifacts are static screenshots with described motions. CSS keyframes handle text stretching (&quot;THISSSSS&quot; effect), while hover states use `:hover` pseudo-classes. No WebGL required since no 3D scenes exist in source material.  
+
+# Ditto build plan  
+1. Create HTML structure with fixed 16:9 container, top-left logo (sun icon + &quot;SAM.JOHN.CREATES&quot;), top-right label (&quot;INVIDEO EDITOR&quot;)  
+2. Style background using `background-color` for warm orange (#FFA500) left section and dark brown (#3D2B1C) right section  
+3. Implement text animations via CSS keyframes:  
+   - `@keyframes stretch { 0% { transform: scale(1); } 50% { transform: scale(1.2); } }` for &quot;THISSSSS&quot; (f01_004.6s)  
+   - Gradient text using `background-clip: text; -webkit-background-clip: text; color: transparent;` with purple gradient (#8A2BE2 → #FF6B35) for &quot;Invideo&quot; (f07_023.1s)  
+4. Generate textures via local model:  
+   - Green orb texture (`#00FF9D`) using `radial-gradient`  
+   - Honeycomb lamp glow (`#FFFF00`) with `box-shadow: 0 0 20px #FFFF00;`  
+5. Procedural elements:  
+   - Cursor hover states via `::after` pseudo-elements (f00_001.5s)  
+   - Text animation triggers using `animation-play-state: paused;` for interactive control  
+
+# Unknowns  
+- Exact positioning of &quot;Claude&quot; label in top-right corner (only described as orange in f00_001.5s)  
+- Whether the green orb emits light or is purely colored (no motion blur visible in static frames)  
+- Meaning of &quot;hand-cloth sound effects packs&quot; claim (no audio elements present in source material)  
+- Specific UI states for Invideo Editor&#x27;s timeline panels beyond described screenshots
+</pre></details></section><section><h2>Dgm_wQBm9eR</h2><div class="v"><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_u5SD9OY_00006.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_uNIDkun_00001.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_uXbH3YO_00002.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_udjDKN6_00003.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_ukKDtNW_00004.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_urhlzbM_00005.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_vJjn0rE_00007.mp4" controls muted loop playsinline></video><video src="posts/instagram_Dgm_wQBm9eR/media/Dgm_vLbjuvR_00008.mp4" controls muted loop playsinline></video></div><img src="posts/instagram_Dgm_wQBm9eR/frames/contact.jpg"><details><summary>Caption</summary><pre># Instagram post Dgm_wQBm9eR
+
+- **URL:** https://www.instagram.com/p/Dgm_wQBm9eR/
+- **Author:** johnbucog (John)
+- **Date:** 2026-12-06
+- **Stats:** likes 3784, comments 417
+- **Hashtags:** #ArtlistPartner
+
+## Caption
+
+Save this before your next edit ✍🏼
+
+Six effects, made with the @artlist.io AI Agent.
+
+Comment “AGENT” for the prompts.
+
+#ArtlistPartner
+
+## Transcript (0 words)
+
+_(no speech / not transcribed)_
+
+## Media
+
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_u5SD9OY_00006.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_uNIDkun_00001.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_uXbH3YO_00002.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_udjDKN6_00003.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_ukKDtNW_00004.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_urhlzbM_00005.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_vJjn0rE_00007.mp4`
+- `posts/instagram_Dgm_wQBm9eR/media/Dgm_vLbjuvR_00008.m</pre></details><details open><summary>Local model understanding</summary><pre># What it is  
+An Instagram Reel showcasing six AI-generated video effects created by Artlist.io’s platform. The post features static frames from each effect (Thermal, Glass Distortion, Super 8, Mix Media, Night Vision, Datamosh) with consistent UI overlays promoting the tool. Creator John offers &quot;prompts&quot; via comments for users to replicate these effects.  
+
+# The thing to rebuild  
+- 8 static frame images (`contact.jpg`, `f00_*.jpg`–`f15_*.jpg`) showing effect previews  
+- Text overlays: Effect names, creator credits, and stylized &quot;No [effect]...&quot; phrases  
+- Background visuals: Thermal beach, glass-distorted gradients, Super 8 film grain, etc.  
+
+# Timeline  
+| Time | On-screen content |  
+|------|-------------------|  
+| 0.1s–2.5s | Contact sheet (frame `contact.jpg`) showing all effects in a grid |  
+| 0.7s–1.9s | Effect 5: Thermal – Dusk beach with glowing figures, &quot;No Thermal lens.&quot; text |  
+| 1.2s–3.8s | Effect 2: Super 8 – Silhouetted person against sunset, &quot;No film,&quot; text |  
+| 0.9s–2.3s | Effect 3: Mix Media – Glitchy urban scene with Japanese signage |  
+| 1.5s–3.8s | Effect 4: Night Vision – Green-tinted vehicle footage |  
+| 1.7s–3.8s | Effect 6: Datamosh – Pixelated glitch art with &quot;No broken files.&quot; text |  
+| 0.7s–1.8s | Call-to-action frame: Red background, &quot;comment &#x27;AGENT&#x27;&quot; prompt |  
+
+# Visual spec  
+- **Layout**: Grid of effect previews (contact sheet) + single-effect frames with top-left/right labels and centered text.  
+- **Colors**:  
+  - Thermal: `#FFC107` (yellow), `#2E5E3A` (dark blue)  
+  - Glass Distortion: `#8000FF` (purple), `#FFD700` (gold)  
+  - Super 8: `#FFA04D` (orange), `#FFFF00` (yellow)  
+  - Night Vision: `#2E5E3A` (green), `#FFD700` (yellow)  
+- **Typography**: Bold sans-serif for effect names; handwritten-style for &quot;No&quot; text; distressed font for &quot;filter&quot; in Glass Distortion.  
+- **Objects**: Glowing human silhouettes, ribbed glass distortion lines, Super 8 film grain, pixelated Datamosh smears.  
+
+# Motion and interactions  
+- **Implied motion**: Text like &quot;bends into strips&quot; (Glass Distortion) suggests dynamic distortion; &quot;pixels smear with movement&quot; (Datamosh) implies motion-triggered effects.  
+- **UI behavior**: Static app interface elements (e.g., &quot;Manual&quot; dropdown, microphone icon) appear as overlays but show no cursor/hover interaction in stills.  
+- **Transitions**: None visible in frames—each effect is presented as a static screenshot within the Reel.  
+
+# Likely tech  
+- **CSS/HTML**: Static layout for frame grids and text (no animation needed).  
+- **Local image model**: Generate textures from frame data (`f00_*.jpg`–`f15_*.jpg`) via Stable Diffusion to match exact color palettes.  
+- **No shaders/GSAP**: Motion is implied but not present in stills; rebuild focuses on static artifacts only.  
+
+# Ditto build plan  
+1. **HTML structure**: Create a grid container with 8 `&lt;div&gt;` elements for frames (using `contact.jpg` as header).  
+2. **CSS styling**:  
+   - Set background colors per effect (`#FFC107` for Thermal, etc.) using hex codes from visual spec.  
+   - Apply bold sans-serif font to labels; handwritten-style font for &quot;No&quot; text via `font-family: &#x27;Courier New&#x27;`.  
+3. **Image generation**:  
+   - Use local image model (e.g., Stable Diffusion) on frame data (`f00_*.jpg`–`f15_*.jpg`) to recreate exact color palettes and text overlays.  
+   - Generate missing textures (e.g., glass distortion stripes) via procedural noise in CSS `background-image`.  
+4. **Procedural elements**:  
+   - Render &quot;No [effect]...&quot; phrases with colored text using CSS variables (`--thermal-yellow: #FFC107`).  
+   - Add pixelated Datamosh effects via `background-blend-mode` on glitch textures.  
+
+# Unknowns  
+- Exact video transitions between effects (not visible in still frames).  
+- Whether the glowing figures are foreground subjects or background elements (inferred as silhouettes from frame notes).  
+- Timing of UI interactions (e.g., when &quot;Manual&quot; dropdown appears—only shown statically).  
+- Audio context (no speech/transcript provided; &quot;whisper failed&quot; confirms no audio data exists).
+</pre></details></section><section><h2>Dg-_O-mCUu8</h2><div class="v"><video src="posts/instagram_Dg-_O-mCUu8/media/Dg-_O-mCUu8_00001.mp4" controls muted loop playsinline></video></div><img src="posts/instagram_Dg-_O-mCUu8/frames/contact.jpg"><details><summary>Caption</summary><pre># Instagram reel Dg-_O-mCUu8
+
+- **URL:** https://www.instagram.com/reel/Dg-_O-mCUu8/
+- **Author:** tiarnan.ai (Tiarnan | AI Automation)
+- **Date:** 2026-12-15
+- **Stats:** likes 3698, comments 3383
+- **Hashtags:** #3danimation #aitools #b3d #blender #claude #claudecode
+
+## Caption
+
+Comment &quot;ANIMATE&quot; and I&#x27;ll send all 5 over.🔥
+
+#blender #claude #claudecode #3danimation #b3d #aitools
+
+## Transcript (100 words, en)
+
+Clawed just killed 3D animation, all it takes is 5 free plugin. First, meta&#x27;s map anything. Give it a few photos and it builds a full 3D world. Then, Blender MCP lets Clawed take over Blender to build your scenes, props, and animation. Next, 10 cents Hunyuan 3D turns one photo into a detailed 3D character. But those characters can&#x27;t move yet. So, UniRig gives each one a skeleton and Clawed can pose and animate them any way you want. Finally, Polyhaven gives your world the textur</pre></details><details open><summary>Local model understanding</summary><pre># What it is
+This Instagram reel promotes five free AI plugins that supposedly simplify 3D animation creation, claiming they &quot;killed&quot; traditional workflows. Created by tiarnan.ai (Tiarnan | AI Automation), the post offers viewers a downloadable package by commenting &quot;ANIMATE.&quot; The creator positions these tools as revolutionary for generating full 3D worlds and animations without manual work.
+
+# The thing to rebuild
+A static split-screen web page showing sequential plugin UI mockups (MapAnything, Blender MCP, Hunyuan 3D, UniRig, Poly Haven) in the top panel while a speaker appears in the bottom panel. Each frame displays a distinct plugin interface with numbered navigation (&quot;PLUGIN X OF 5&quot;) and corresponding visual elements like 3D renders or app windows.
+
+# Timeline
+- **001.1s**: Top panel shows &quot;Claude just killed 3D&quot; text over crumbling sand figure; bottom panel features speaker against festive backdrop  
+- **003.2s**: Top panel displays &quot;5 free plugins&quot; banner with forest scene; bottom panel shows navigation buttons (&quot;1&quot;, &quot;2&quot;)  
+- **005.3s–007.5s**: Sequential plugin UI for MapAnything (photo upload window, 3D world preview)  
+- **009.6s–013.9s**: Blender MCP interface showing TV screen with &quot;Claude connected ✓&quot; and block characters  
+- **016.0s–020.3s**: Hunyuan 3D plugin UI with grayscale character model and navigation buttons  
+- **022.5s–024.6s**: UniRig interface showing skeleton rigging options in Blender workspace  
+- **026.7s–031.0s**: Poly Haven UI displaying Chanel perfume bottle 3D render with &quot;100% free&quot; badge  
+- **033.1s**: Split-screen comment prompt (&quot;ANIMATE&quot;) over forest scene + speaker  
+
+# Visual spec
+**Layout**: Vertical split screen (65%/35%) - top panel = plugin UI, bottom panel = speaker against warm-toned background with Christmas tree/plants.  
+**Colors**:  
+- Top panel: Red (#E74C3C) banners, yellow (#FFD700) text boxes, brown (#A0522D) accents for macOS windows  
+- Bottom panel: Warm orange/yellow gradients (255,180,100), green (#2ECC71) &quot;Sent!&quot; badge  
+**Typography**: Bold sans-serif headers (e.g., &quot;PLUGIN 3 OF 5&quot;), regular font for labels (&quot;★15.9K&quot;)  
+**Objects**:  
+- Top panel: macOS-style windows with red/yellow/green dots, dashed upload boxes, 3D renders (sand figure, forest, Chanel bottle)  
+- Bottom panel: Static speaker image, string lights, potted plant  
+
+# Motion and interactions
+- **Text transitions**: &quot;PLUGIN X OF 5&quot; banners fade in/out at each timestamp (001.1s → 033.1s)  
+- **UI navigation**: Green checkmarks highlight selected plugins; red circles indicate active step (&quot;4 UniRig&quot;)  
+- **Implied motion**: Glowing wire connecting &quot;Claude&quot; character to TV screen (011.8s), radiating red lines on perfume bottle (028.9s)  
+- **No actual interaction**: All frames are static screenshots; no cursor/hover states visible  
+
+# Likely tech
+- **Three.js / WebGL shaders**: For 3D renders (sand figure, Chanel bottle) using `THREE.MeshStandardMaterial` with custom lighting  
+- **CSS animations**: Text fade-ins (&quot;PLUGIN X OF 5&quot;) via `@keyframes` and opacity transitions  
+- **Static image generation**: Plugin UI mockups rendered as SVGs or canvas elements (no video)  
+- **Reasoning**: Source frames show static screenshots; no motion cues beyond implied effects. The reel&#x27;s &quot;rebuild&quot; must be purely visual, not interactive.  
+
+# Ditto build plan
+1. Create HTML structure with `&lt;div class=&quot;split-screen&quot;&gt;` containing top/bottom panels  
+2. Generate textures via local model:  
+   - Sand texture (crumbling figure) using `three.js` + `SimplexNoise`  
+   - Chanel perfume bottle render via `Three.js` with `MeshStandardMaterial` and custom UV mapping  
+3. Implement plugin UI as static SVGs:  
+   - macOS window frames (`&lt;path&gt;` for red/yellow/green dots)  
+   - Navigation buttons (red circles, green checkmarks) using CSS pseudo-elements  
+4. Add CSS animations:  
+   - `@keyframes fadeIn` for &quot;PLUGIN X OF 5&quot; banners at each timestamp  
+   - `transition: opacity 0.3s ease` for text elements  
+5. Embed static images for speaker background (Christmas tree, string lights) and plugin visuals  
+
+# Unknowns
+- **Speaker&#x27;s actual video**: Only static frames provided; no audio/video source exists in source material  
+- **Exact transition timing**: Frames show static UI but not animation speed between plugins  
+- **&quot;Comment ANIMATE&quot; interaction**: How the comment prompt triggers download isn&#x27;t shown (only final frame shows &quot;Sent!&quot; badge)  
+- **3D model details**: Sand texture&#x27;s granularity, perfume bottle&#x27;s reflection quality must be guessed from visual cues
+</pre></details></section>

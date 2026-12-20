@@ -1,0 +1,7 @@
+posts/*/media/
+posts/*/frames_multi/
+.claude-local/
+**/src/gen/
+logs/
+.DS_Store
+__pycache__/

@@ -1,0 +1,99 @@
+{
+  "url": "https://www.instagram.com/p/Dgm_wQBm9eR/",
+  "shortcode": "Dgm_wQBm9eR",
+  "kind": "post",
+  "author": "johnbucog",
+  "author_name": "John",
+  "caption": "Save this before your next edit ✍🏼\n\nSix effects, made with the @artlist.io AI Agent.\n\nComment “AGENT” for the prompts.\n\n#ArtlistPartner",
+  "hashtags": [
+    "ArtlistPartner"
+  ],
+  "upload_date": "2026-12-06",
+  "duration": null,
+  "likes": 3784,
+  "comments_count": 417,
+  "views": null,
+  "media": [
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_u5SD9OY_00006.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_uNIDkun_00001.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_uXbH3YO_00002.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_udjDKN6_00003.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_ukKDtNW_00004.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_urhlzbM_00005.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_vJjn0rE_00007.mp4",
+    "posts/instagram_Dgm_wQBm9eR/media/Dgm_vLbjuvR_00008.mp4"
+  ],
+  "transcript": "",
+  "transcript_words": 0,
+  "language": null,
+  "frames": [
+    {
+      "t": 0.1,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f00_000.1s.jpg"
+    },
+    {
+      "t": 0.2,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f01_000.2s.jpg"
+    },
+    {
+      "t": 0.4,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f02_000.4s.jpg"
+    },
+    {
+      "t": 0.6,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f03_000.6s.jpg"
+    },
+    {
+      "t": 0.7,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f04_000.7s.jpg"
+    },
+    {
+      "t": 0.9,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f05_000.9s.jpg"
+    },
+    {
+      "t": 1.0,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f06_001.0s.jpg"
+    },
+    {
+      "t": 1.2,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f07_001.2s.jpg"
+    },
+    {
+      "t": 1.4,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f08_001.4s.jpg"
+    },
+    {
+      "t": 1.5,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f09_001.5s.jpg"
+    },
+    {
+      "t": 1.7,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f10_001.7s.jpg"
+    },
+    {
+      "t": 1.9,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f11_001.9s.jpg"
+    },
+    {
+      "t": 2.0,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f12_002.0s.jpg"
+    },
+    {
+      "t": 2.2,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f13_002.2s.jpg"
+    },
+    {
+      "t": 2.3,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f14_002.3s.jpg"
+    },
+    {
+      "t": 2.5,
+      "path": "posts/instagram_Dgm_wQBm9eR/frames/f15_002.5s.jpg"
+    }
+  ],
+  "contact_sheet": "posts/instagram_Dgm_wQBm9eR/frames/contact.jpg",
+  "errors": [
+    "whisper failed: Error opening output files: Invalid argument"
+  ]
+}

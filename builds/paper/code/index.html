@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper Explainer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Geist+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="stage-container">
+            <div class="stage" id="stage">
+                <!-- Background SVG will be inserted here -->
+                <svg class="background-svg" width="100%" height="100%" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet">
+                    <defs>
+                        <filter id="shadow">
+                            <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.18"/>
+                        </filter>
+                        <filter id="grain">
+                            <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" result="noise"/>
+                            <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+                        </filter>
+                    </defs>
+                </svg>
+
+                <!-- Storyboard view -->
+                <div class="storyboard-view" id="storyboardView">
+                    <!-- Storyboard elements will be inserted here -->
+                </div>
+
+                <!-- Final view -->
+                <div class="final-view" id="finalView">
+                    <!-- Final elements will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Beat counter and timecode -->
+            <div class="beat-info">
+                <span class="beat-counter" id="beatCounter">BEAT 01/07   00:00.00 / 00:22.40</span>
+            </div>
+
+            <!-- Captions for each beat -->
+            <div class="captions">
+                <div class="caption" id="caption1">It starts on a hillside.</div>
+                <div class="caption" id="caption2">Picked by hand, cherry by cherry.</div>
+                <div class="caption" id="caption3">Dried in the sun for weeks.</div>
+                <div class="caption" id="caption4">Across the ocean in sacks.</div>
+                <div class="caption" id="caption5">Roasted until it cracks.</div>
+                <div class="caption" id="caption6">Ground just before brewing.</div>
+                <div class="caption" id="caption7">And finally, your cup.</div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="playPauseBtn">▶</button>
+                <div class="scrub-bar" id="scrubBar">
+                    <div class="beat-markers">
+                        <!-- Beat markers will be inserted here -->
+                    </div>
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <button class="control-btn" id="splitToggleBtn">S</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

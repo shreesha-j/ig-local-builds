@@ -6,7 +6,7 @@ ROOT=${0:A:h:h}; cd $ROOT; mkdir -p logs .claude-local
 typeset -A POST=(paper instagram_DhELXmcBvvD kinetic instagram_Deb92wnISDm sixlooks instagram_Dgm_wQBm9eR fivetools instagram_Dg-_O-mCUu8)
 M=${CODER:-qwen3-coder-64k}
 SK=/Users/sreeshaj/Documents/Work/temp/Local_project/.claude/skills
-for s in ${@:-paper kinetic sixlooks fivetools}; do
+for s in ${=${*:-paper kinetic sixlooks fivetools}}; do
   echo "$(date +%H:%M) start: $s"
   CLAUDE_CONFIG_DIR=$ROOT/.claude-local ANTHROPIC_BASE_URL=http://127.0.0.1:11434 ANTHROPIC_AUTH_TOKEN=ollama ANTHROPIC_API_KEY= \
   ANTHROPIC_MODEL=$M ANTHROPIC_DEFAULT_HAIKU_MODEL=$M ANTHROPIC_DEFAULT_SONNET_MODEL=$M ANTHROPIC_DEFAULT_OPUS_MODEL=$M \

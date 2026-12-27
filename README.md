@@ -1,13 +1,14 @@
 # ig-local-builds
 
-Four Instagram posts, understood and rebuilt as small web pages by local models (no paid models), built 2026-12-20.
+Four Instagram posts, understood by local models (no paid models) and planned as small web pages, 2026-12-20. One page
+was finished (kinetic), one got as far as code (paper), two stopped at the brief.
 
-| Post | What the local models made of it | Build |
-|---|---|---|
-| `posts/instagram_Deb92wnISDm/` | understanding, frame notes, transcript | `builds/fivetools/` |
-| `posts/instagram_Dg-_O-mCUu8/` | understanding, frame notes, transcript | `builds/kinetic/` |
-| `posts/instagram_Dgm_wQBm9eR/` | understanding, frame notes, transcript | `builds/paper/` |
-| `posts/instagram_DhELXmcBvvD/` | understanding, frame notes, transcript | `builds/sixlooks/` |
+| Post | What it shows | Build | State |
+|---|---|---|---|
+| `posts/instagram_Deb92wnISDm/` | an AI agent making motion-graphics text animations with sound | [`builds/kinetic/`](builds/kinetic/) | finished page |
+| `posts/instagram_DhELXmcBvvD/` | a "paper explainer": cut-out pictures animated with code over 7 beats | [`builds/paper/`](builds/paper/) | code and raw output |
+| `posts/instagram_Dg-_O-mCUu8/` | a promo reel, "5 free AI tools for 3D animation" | [`builds/fivetools/`](builds/fivetools/) | brief only |
+| `posts/instagram_Dgm_wQBm9eR/` | six AI "video looks" (thermal, glass, Super 8, mixed media, night vision, datamosh) | [`builds/sixlooks/`](builds/sixlooks/) | brief only |
 
 Each post folder holds the post text, its transcript, chosen frames and `UNDERSTANDING.md` (what the local model saw and
 its build plan); `index.html` shows all four side by side. `tools/` has the builder brief and scripts; `shared/` the
